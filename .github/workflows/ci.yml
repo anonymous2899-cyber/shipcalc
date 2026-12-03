@@ -31,7 +31,7 @@ jobs:
       - name: Ruff format check
         run: ruff format --check .
 
-    test:
+  test:
       needs: lint
       strategy:
         fail-fast: false

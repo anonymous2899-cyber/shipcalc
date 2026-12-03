@@ -1,6 +1,6 @@
 """Shipping rates by zone."""
 
-ZONES = {"local": 5.0, "national": 9.5, "international": 24.0}
+ZONES = {"local": 6.0, "national": 9.5, "international": 24.0}
 PER_KG = {"local": 1.0, "national": 2.0, "international": 6.5}
 FREE_SHIPPING_THRESHOLD = 100.0
 
